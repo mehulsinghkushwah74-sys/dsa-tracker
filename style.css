@@ -141,9 +141,10 @@ table {
 
 th,
 td {
-    padding: 14px 14px;
-    text-align: center;
-    vertical-align: middle;
+    padding: 8px 8px;
+    text-align: start;
+    vertical-align:middle ;
+    max-width: 120px;
     border-bottom: 1px solid var(--border);
 }
 
@@ -269,6 +270,7 @@ tbody tr:hover {
     display: flex;
     align-items: center;
     background-color: transparent;
+    cursor: pointer;
     border: none;
     font-size: 2rem;
 }
@@ -305,15 +307,30 @@ tbody tr:hover {
     cursor: pointer;
 }
 
-td{
-    gap: 10px;
+tbody{
+    font-size: 15px;
 }
-
 .edit{
     padding: 4px 10px;
     border-radius: 4px;
+    margin-left: 15px;
+    cursor: pointer;
 }
 .delete{
-    padding: 4px 15px;
+    /* padding: 4% 15px; */
     border-radius: 4px;
+    margin-left: 15px;
+    cursor: pointer;
+}
+
+tr :last-child{
+    padding: 5px 5px;
+    /* max-width: 200px; */
+    flex-wrap: wrap;
+    gap: 20px;
+    /* display: flex; */
+    justify-content: space-between;
+    align-items: center;
+
+    text-align: center;
 }
